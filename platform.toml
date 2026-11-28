@@ -1,0 +1,21 @@
+[project]
+name = "web-node-react-vite"
+type = "web"
+stack = "node"
+template = "react-vite"
+ci = "github"
+language = "node"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-node-react-vite"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[build]
+start = "npx serve -s dist -l ${PORT:-8000}"
+
+[gitflow.protection]
+enforce = true
