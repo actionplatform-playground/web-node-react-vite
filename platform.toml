@@ -14,8 +14,10 @@ repo = "actionplatform-playground/web-node-react-vite"
 strategy = "semver"
 changelog = "conventional"
 
-[build]
-start = "npx serve -s dist -l ${PORT:-8000}"
-
 [gitflow.protection]
 enforce = true
+
+[services]
+
+[deploy]
+target = "aws/amplify"
